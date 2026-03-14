@@ -321,7 +321,7 @@ const RTD_EFFECTS = [
   { id:'half_speed',  duration:15000 },
   { id:'glass_canon', duration:15000 },
 ];
-const RTD_POINTS_PER_KILL = 30; // score per kill (use 3 in prod)
+const RTD_POINTS_PER_KILL = 3; // score per kill (use 3 in prod)
 const RTD_ROLL_COST      = 10; // points needed to roll
 
 
